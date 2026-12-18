@@ -2,10 +2,12 @@ import { randomInt, randomUUID } from "node:crypto";
 import {
   MAX_PLAYERS,
   ROOM_CODE_LEN,
+  type InputPointer,
   type PlayerJoin,
   type PlayerPublic,
   type RoomPhase,
   type RoomStatePayload,
+  type GameResult as GameResultData,
 } from "@wiiwooh/shared";
 
 const ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ"; // no I or O
@@ -21,6 +23,8 @@ export interface Player {
   socketId: string | null;
   lastSeq: number;
   lastPointerAt: number;
+  pendingPointer?: InputPointer;
+  pointerTimer?: NodeJS.Timeout;
   holdTimer?: NodeJS.Timeout;
 }
 
@@ -31,6 +35,7 @@ export interface Room {
   phase: RoomPhase;
   mode: RoomStatePayload["mode"];
   game?: RoomStatePayload["game"];
+  results?: GameResultData["results"];
   players: Map<string, Player>;
   active: Set<string>; // players who are in the current round
   hostTimer?: NodeJS.Timeout;
@@ -68,7 +73,9 @@ export class Rooms {
   }
 }
 
-export type JoinResult = { ok: true; player: Player } | { ok: false; error: string };
+export type JoinResult =
+  | { ok: true; player: Player; previousSocketId?: string | null }
+  | { ok: false; error: string };
 
 export function joinRoom(room: Room, input: Pick<PlayerJoin, "name" | "color" | "token">, socketId: string): JoinResult {
   const all = [...room.players.values()];
@@ -76,11 +83,12 @@ export function joinRoom(room: Room, input: Pick<PlayerJoin, "name" | "color" | 
     const existing = all.find((p) => p.token === input.token);
     if (existing) {
       // reclaim own slot (any phase; stays out of a running round)
+      const previousSocketId = existing.socketId;
       clearTimeout(existing.holdTimer);
       existing.holdTimer = undefined;
       existing.connected = true;
       existing.socketId = socketId;
-      return { ok: true, player: existing };
+      return { ok: true, player: existing, previousSocketId };
     }
   }
   if (room.phase !== "lobby") return { ok: false, error: "game_in_progress" };
@@ -122,4 +130,5 @@ export const snapshot = (room: Room): RoomStatePayload => ({
     motionReady,
     connected,
   })),
+  results: room.results,
 });

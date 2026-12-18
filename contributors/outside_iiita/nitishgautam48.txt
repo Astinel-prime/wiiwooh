@@ -1,0 +1,6 @@
+Name: Nitish Gautam
+GitHub Username: nitishgautam48
+Discord: imortal0008
+College / Year: IIIT Vadodara / Second Year
+Devices you can test on: Windows laptop (Chrome, Edge)
+Something interesting about me: I built BowlIQ, an AI tool that analyses fast-bowling biomechanics from video.

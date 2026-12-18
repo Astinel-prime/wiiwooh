@@ -1,0 +1,41 @@
+Project: wiiwooh — Logo Design (Issue #2)
+Design Style: Refined Kinetic Minimalism
+Design Link (Canva / Figma view-only): https://www.figma.com/design/0geY14NOOQ8KsAofjh8nXQ/Wiiwooh-icon-pack?node-id=0-1&t=A9uCO1JUyPwM9d3n-1
+
+---
+Concept
+---
+A clean, geometrically balanced minimalist identity capturing wiiwooh's core idea—your
+phone is the motion controller and your computer runs the arcade. The circular mark aligns
+a streamlined tilted smartphone silhouette, a single motion-sensor core, and opposing
+orbital swing arcs on a unified circular grid. Open, container-free typography in Plus
+Jakarta Sans and a contrast-calibrated Electric Indigo + Mint palette keep all three
+variants sharp on transparent canvases across both light (#FFFFFF) and dark (#0D1117)
+backgrounds, down to 64x64 px. Original work; no Nintendo or Wii assets used.
+
+---
+Tagline
+---
+Swing. Tilt. Play.
+
+---
+Color Palette (HEX)
+---
+- Electric Indigo (Primary):       #5B4BFF  (Icon gradient: #6657FF -> #4B3BEB)
+- Electric Mint (Motion Accent):   #14D9B5  (Highlight: #52F2D4, Tagline dot: #10CCA9)
+- Deep Obsidian (Screen Cutout):   #121526
+- Cool Slate (Tagline):            #7D859E
+- Pure White (Phone Silhouette):   #FFFFFF
+
+---
+Typography (Free / Open Font License — Google Fonts)
+---
+- Wordmark & Tagline: Plus Jakarta Sans (Bold) — https://fonts.google.com/specimen/Plus+Jakarta+Sans
+
+---
+Files Included
+---
+1. icon-circle.png / icon-circle.svg — Circular icon only (1024x1024 transparent PNG + SVG)
+2. banner.png / banner.svg           — Banner with tagline (1410x480 transparent PNG + SVG)
+3. combined.png / combined.svg       — Icon and banner combined (1680x510 transparent PNG + SVG)
+4. design.txt                        — Design link, HEX palette, and font details

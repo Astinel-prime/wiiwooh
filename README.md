@@ -73,7 +73,7 @@ React • Vite • TypeScript • Tailwind CSS • Phaser • Node.js • Expres
 1. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SETUP.md](SETUP.md).
 2. Pick an open issue and comment **"I'll take this"**.
 3. Wait to be assigned, then fork, branch and open a pull request.
-4. The first line of your PR description must be `**Issue:** #<issue_number>`.
+4. The first line of your PR description must be `Issue : #<issue_number>`.
 
 Questions? Join us on [Discord](https://discord.com/invite/SxBATvUPnC).
 

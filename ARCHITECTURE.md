@@ -70,4 +70,13 @@ One Phaser instance with a scene per game (`FruitSlashScene`, `TargetRushScene`)
 
 ## Constants (`packages/shared/constants.ts`)
 
-`MAX_PLAYERS = 4`, `HOST_GRACE_MS = 15000`, `SLOT_HOLD_LOBBY_MS = 60000`, `ROOM_EMPTY_TTL_MS = 120000`, `POINTER_HZ = 30`, `ROOM_CODE_LEN = 4`.
+`MAX_PLAYERS = 4`, `HOST_GRACE_MS = 15000`, `SLOT_HOLD_LOBBY_MS = 60000`, `POINTER_HZ = 30`, `ROOM_CODE_LEN = 4`.
+
+### Room Lifecycle
+
+- A room remains alive as long as its host is connected, regardless of player count.
+- When the host disconnects, a 15-second grace period begins.
+- If the host reconnects within that period, the existing room is preserved.
+- If the host does not reconnect, the room is destroyed.
+- Disconnected player slots are held for 60 seconds while the room is in the lobby.
+- All players may disconnect without destroying a room whose host remains connected.

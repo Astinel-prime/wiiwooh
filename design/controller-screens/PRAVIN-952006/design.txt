@@ -1,0 +1,61 @@
+wiiwooh — Controller Screens UI Design System (Issue #24)
+Author: PRAVIN-952006
+
+1. Figma File (Anyone with the link can view)
+https://www.figma.com/design/NSt8Ae1hl4WqTNH3x6NzV5/Untitled?node-id=3-18&t=iIlutTYjw6f7bhvo-1
+
+Pages included:
+- Components (C0-components hardware kit: buttons, sliders, toggles, player cartridges, status pills)
+- Controllers (C1-join through C8-status-kicked, plus C6-rotate-overlay portrait)
+
+2. Aesthetic & Brand Alignment
+- Follows the official winning wiiwooh logo ("Refined Kinetic Minimalism", prakhar81980) paired with a dark retro-modern handheld controller shell (recessed LCD bays, molded grip rails, tactile beveled triggers, micro LED indicators).
+- Official tagline: "Swing. Tilt. Play."
+- 100% original work, free-to-use fonts only, zero Nintendo or Wii imagery.
+
+3. Colour Palette (HEX)
+- Deep Obsidian Canvas:      #0D1117
+- Elevated Hardware Shell:   #121526
+- Surface Border / Bezel:    #232842
+- Electric Indigo (Primary): #5B4BFF (Gradient: #6657FF -> #4B3BEB)
+- Electric Mint (Motion):    #14D9B5 (Highlight: #52F2D4, Tagline dot: #10CCA9)
+- Cool Slate (Secondary):    #7D859E
+- Pure White (Headings):     #FFFFFF
+- Warning / Calibrating:     #F59E0B
+- Danger / Denied / Kicked:  #EF4444
+
+4. Four Colorblind-Safe Player Colours (Shape + Colour + Label)
+- P1 (Circle):   #38BDF8 (Sky Blue)
+- P2 (Triangle): #FB923C (Warm Orange)
+- P3 (Diamond):  #4ADE80 (Bright Green)
+- P4 (Square):   #F472B6 (Vivid Pink)
+
+5. Typography (Free / Google Fonts / OFL)
+- Headings & Wordmark: Plus Jakarta Sans (Bold 700, SemiBold 600)
+- Body & Labels:       Inter (Medium 500, SemiBold 600)
+- Room Codes & Values: JetBrains Mono / Tabular Monospace (Bold 700)
+
+6. Spacing Scale & Touch Ergonomics
+- Base Grid: 4px (4, 8, 12, 16, 20, 24, 32, 48px)
+- Landscape Canvas: 844 x 390 px (C1-C5, C7-C8)
+- Portrait Overlay: 390 x 844 px (C6-rotate-overlay)
+- Minimum Touch Target: >= 48 x 48 px across all buttons, swatches, toggles, and sliders
+- Eyes-Free Play Screen (C5): Oversized right-thumb FIRE pad (~200px zone) + separated left-thumb RECENTER pill (140x64px) with generous dead space to prevent accidental taps
+
+7. Exported Screens (16 PNGs)
+- C0-components.png
+- C1-join.png
+- C2-enable-motion.png
+- C2-enable-motion-granted.png
+- C2-enable-motion-denied.png
+- C2-enable-motion-unsupported.png
+- C2-enable-motion-unavailable.png
+- C3-calibrate.png
+- C3-calibrate-success.png
+- C4-lobby-wait.png
+- C5-play-screen.png
+- C6-rotate-overlay.png
+- C7-settings.png
+- C8-status-disconnected.png
+- C8-status-reconnecting.png
+- C8-status-kicked.png

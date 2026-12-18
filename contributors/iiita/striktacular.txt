@@ -1,0 +1,7 @@
+Name: abhishek srivastava
+GitHub Username: striktacular
+Discord: abhi.sri
+College / Year: iiita first year
+Roll Number (IIITA students only): iec2026024
+Devices you can test on (e.g. Android Chrome, iPhone Safari): android chrome, linux, windows
+Something interesting about me: i can code a 2d raycaster in under 10 minutes in sfml

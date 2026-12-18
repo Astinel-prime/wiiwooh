@@ -1,0 +1,7 @@
+Name: Nitish Prabagaran
+GitHub Username: NITISH-027
+Discord: Nitish027
+College / Year: Panimalar Engineering College, Chennai / 2nd Year
+Roll Number (IIITA students only): N/A
+Devices you can test on (e.g. Android Chrome, iPhone Safari): Windows Chrome, Android Chrome
+Something interesting about me: Second year CSE student who got into open source through hackathons and now ships PRs every week.

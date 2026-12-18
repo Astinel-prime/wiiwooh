@@ -1,0 +1,7 @@
+Name: Rajeev Kumawat
+GitHub Username: rajeev-k47
+Discord: rajeev_k47
+College / Year: IIT Roorkee, 4th Year
+Roll Number (IIITA students only): N/A
+Devices you can test on (e.g. Android Chrome, iPhone Safari): Android Chrome, Windows Chrome, Linux Chrome (no macOS/iOS)
+Something interesting about me: I’m a mechanical engineering student who ends up fixing small JS bugs at midnight.

@@ -27,15 +27,26 @@ export const RoomCreate = z.object({ hostToken: id.optional() }).strict();
 export const RoomSetMode = z.object({ mode: z.enum(MODES) }).strict();
 export const RoomStart = z.object({ game: z.enum(GAMES) }).strict();
 export const RoomKick = z.object({ playerId: id }).strict();
-export const GameResult = z
-  .object({
-    results: z
-      .array(
-        z.object({ playerId: id, score: z.number().int().min(-100000).max(100000), disconnected: z.boolean() }).strict()
-      )
-      .max(MAX_PLAYERS),
-  })
-  .strict();
+const GameResultEntry = z.object({
+  playerId: id,
+  score: z.number().int().min(-100000).max(100000),
+  disconnected: z.boolean(),
+}).strict();
+
+const GameResults = z.array(GameResultEntry).max(MAX_PLAYERS).superRefine((results, ctx) => {
+  const ids = results.map((result) => result.playerId);
+
+  if (new Set(ids).size !== ids.length) {
+    ctx.addIssue({
+      code: "custom",
+      message: "Duplicate player IDs in results",
+    });
+  }
+});
+
+export const GameResult = z.object({
+  results: GameResults,
+}).strict();
 
 // ---- server -> clients
 export const PlayerPublic = z.object({
@@ -44,17 +55,18 @@ export const PlayerPublic = z.object({
   color: z.enum(PLAYER_COLORS),
   motionReady: z.boolean(),
   connected: z.boolean(),
-});
+}).strict();
 export const RoomStatePayload = z.object({
   code: RoomCode,
   state: z.enum(ROOM_PHASES),
   mode: z.enum(MODES),
   game: z.enum(GAMES).optional(),
   players: z.array(PlayerPublic).max(MAX_PLAYERS),
-});
-export const PlayerJoined = z.object({ playerId: id, token: id });
-export const HostStatus = z.object({ connected: z.boolean() });
-export const ErrorPayload = z.object({ code: z.string(), message: z.string() });
+  results: GameResults.optional(),
+}).strict();
+export const PlayerJoined = z.object({ playerId: id, token: id }).strict();
+export const HostStatus = z.object({ connected: z.boolean() }).strict();
+export const ErrorPayload = z.object({ code: z.string(), message: z.string() }).strict();
 export const Empty = z.object({}).strict();
 
 // relayed to host: same payload plus playerId
@@ -75,4 +87,7 @@ export type PlayerPublic = z.infer<typeof PlayerPublic>;
 export type RoomStatePayload = z.infer<typeof RoomStatePayload>;
 export type PointerRelay = z.infer<typeof PointerRelay>;
 export type ActionRelay = z.infer<typeof ActionRelay>;
-
+export type PlayerJoined = z.infer<typeof PlayerJoined>;
+export type HostStatus = z.infer<typeof HostStatus>;
+export type ErrorPayload = z.infer<typeof ErrorPayload>;
+export type Empty = z.infer<typeof Empty>;

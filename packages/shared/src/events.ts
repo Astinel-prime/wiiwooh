@@ -25,7 +25,9 @@ export const EVENTS = {
 export type EventName = (typeof EVENTS)[keyof typeof EVENTS];
 
 /** Events not listed here are allowed in any phase. */
-export const EVENT_PHASES: Readonly<Record<string, readonly RoomPhase[]>> = {
+export const EVENT_PHASES: Partial<
+  Record<EventName, readonly RoomPhase[]>
+> = {
   [EVENTS.inputPointer]: ["playing"],
   [EVENTS.inputAction]: ["playing"],
   [EVENTS.roomSetMode]: ["lobby"],

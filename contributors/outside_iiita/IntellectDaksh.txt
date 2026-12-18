@@ -1,0 +1,7 @@
+Name: Daksh
+GitHub Username: IntellectDaksh
+Discord: uideas0007
+College / Year: ATLAS SkillTech University / 1st Year (CS with AI & ML)
+Roll Number (IIITA students only): N/A
+Devices you can test on (e.g. Android Chrome, iPhone Safari): Windows Desktop Chrome, Android Chrome
+Something interesting about me: 1st year CS (AI & ML) student who enjoys building developer tools and browser utilities.

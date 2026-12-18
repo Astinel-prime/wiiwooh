@@ -64,9 +64,10 @@ Phone motion sensors only work on HTTPS. We use mkcert to make a certificate you
 4. **Trust the CA on your phone.** Run `mkcert -CAROOT` and take `rootCA.pem` from that folder to your phone (email or cloud drive). **Never share `rootCA-key.pem`.**
    - **iPhone:** open the file in Mail or Safari, install the profile in Settings, then turn on full trust in *Settings → General → About → Certificate Trust Settings*. (Tested.)
    - **Android:** *Settings → Security → Install a certificate → CA certificate*. (Not yet tested. Reports welcome!)
-5. Restart `npm run dev`, open `/host`, and **scan the QR code**. It already contains your LAN IP.
-6. Tap **Enable Motion Controls** and allow access.
+5. Restart `npm run dev` and check that the terminal shows an `https://` address.
+6. **Test motion:** on your phone, open `https://<your-LAN-IP>:5173/motion-test.html`, tap **Enable Motion**, and tilt the phone. `Secure context` should be `true` and the values should change.
 
+> The phone controller (`/play`) is still being built, so scanning the QR code on `/host` only shows a placeholder for now.
 If the QR shows the wrong IP, start with an override: `HOST_IP=192.168.1.23 npm run dev` (PowerShell: `$env:HOST_IP="192.168.1.23"; npm run dev`).
 
 Your IP changes when you switch networks. Re-run step 3 with the new IP.

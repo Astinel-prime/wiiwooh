@@ -1,0 +1,7 @@
+Name: Lakshmi Pranay Tej Ravulakol
+GitHub Username: Pranay207
+Discord: N/A
+College / Year: KG REDDY COLLEGE OF ENGINEERING AND TECHNOLOGY / 3rd year, CSE
+Roll Number (IIITA students only): N/A (outside IIIT Allahabad)
+Devices you can test on: Windows PC, Chromium desktop browser
+Something interesting about me: My Fruit Slash art and sound pack contribution was merged into wiiwooh in PR #57.

@@ -1,0 +1,7 @@
+Name: Pranshu Sethi
+GitHub Username: iampranshusethi
+Discord: artificially1ntelligent
+College / Year: IIITA 2nd year
+Roll Number (IIITA students only): IIT2025283
+Devices you can test on (e.g. Android Chrome, iPhone Safari): Android Chrome, Windows laptop (Chrome/Edge)
+Something interesting about me: I almost always have music playing while I code.

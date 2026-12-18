@@ -1,0 +1,7 @@
+Name: Aman Kumar
+GitHub Username: aman13-oss
+Discord: nobita_15_13
+College / Year: PW Institute of Innovation / 2nd Year
+Roll Number (IIITA students only): N/A
+Devices you can test on: MacBook Air (Chrome)
+Something interesting about me: I enjoy AI/ML, web development and contributing to open-source projects.

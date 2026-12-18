@@ -1,0 +1,7 @@
+Name: Tejasv Lata
+GitHub Username: tejasv01
+Discord: mr_rick67
+College / Year: IIIT Allahabad / 2nd Year
+Roll Number: IIT2025041
+Devices you can test on: macOS Chrome / Safari
+Something interesting about me: I built a C++ version control system modeled after Git's DAG architecture from scratch.

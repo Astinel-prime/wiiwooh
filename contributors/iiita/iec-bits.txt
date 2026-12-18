@@ -1,0 +1,5 @@
+Name: Naman Agrawal
+GitHub Username: iec-bits
+College / Year: iiita 1st year
+Roll Number (IIITA students only): iec2026027
+Devices you can test on (e.g. Android Chrome, iPhone Safari): android chrome

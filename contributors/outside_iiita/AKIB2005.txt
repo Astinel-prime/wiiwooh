@@ -1,0 +1,7 @@
+Name: Akib Shaikh
+GitHub Username: AKIB2005
+Discord: akib2885
+College / Year: N. K. Orchid College of Engineering & Technology, Solapur / Third Year CSE
+Roll Number (IIITA students only): N/A
+Devices you can test on (e.g. Android Chrome, iPhone Safari): Windows Chrome
+Something interesting about me: I enjoy building projects and contributing to open source.

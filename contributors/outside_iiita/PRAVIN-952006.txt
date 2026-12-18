@@ -1,0 +1,7 @@
+Name: Pravin G
+GitHub Username: PRAVIN-952006
+Discord: pravin_ff
+College / Year: SSN College of Engineering, Chennai / 3rd Year
+Roll Number (IIITA students only): N/A
+Devices you can test on (e.g. Android Chrome, iPhone Safari): macOS Chrome, Android Chrome
+Something interesting about me: M.Tech CSE (Integrated) student who loves building interactive web apps and shipping fast in open-source sprints.

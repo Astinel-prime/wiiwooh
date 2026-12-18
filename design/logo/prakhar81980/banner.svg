@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 320" width="940" height="320">
+  <defs>
+    <linearGradient id="bn_arc" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14D9B5" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#14D9B5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#52F2D4" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pure Minimal Wordmark -->
+  <text x="52" y="178" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="152" letter-spacing="-4" fill="#5B4BFF">wiiwooh</text>
+
+  <!-- Confident Minimal Tagline -->
+  <text x="60" y="242" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="34" letter-spacing="1.2" fill="#7D859E">
+    Swing<tspan fill="#10CCA9">.</tspan>  Tilt<tspan fill="#10CCA9">.</tspan>  Play<tspan fill="#10CCA9">.</tspan>
+  </text>
+
+  <!-- Single Clean Matching Kinetic Arc + Node -->
+  <path d="M 648.93 291.89 A 174 174 0 0 0 823.83 75.91"
+        fill="none" stroke="url(#bn_arc)" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="808.63" cy="36.31" r="9.5" fill="#52F2D4"/>
+</svg>
